@@ -17,244 +17,202 @@
 <link rel="icon" href="img/logo.png">
 
 <link rel="stylesheet" href="assets/tienda.css">
+<link rel="stylesheet" href="assets/tienda-moderno.css">
+
 
 
 <meta name="generator" content="unicom-tienda">
 </head>
-<body>
-<header class="top">
+<body class="moderno">
+<header class="top mod-top">
   <a class="marca" href="./"><img src="img/logo.png" alt=""><span>Roberto Javier Mendoza</span></a>
-  <button class="btn carrito" data-accion="carrito" aria-label="Ver mi pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></svg><b id="carrito-n" hidden>0</b></button>
+  <nav class="mod-nav" aria-label="Secciones"><a href="./">Inicio</a><a href="./#catalogo">Catálogo</a><a href="./#ubicacion">Ubicación</a></nav>
+  <div class="mod-acc">
+    <button class="btn icono" data-accion="buscar" aria-label="Buscar productos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <a class="btn mod-wa" href="https://wa.me/3755833487" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="btn carrito" data-accion="carrito" aria-label="Ver mi pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></svg><b id="carrito-n" hidden>0</b></button>
+  </div>
 </header>
-<main class="wrap">
+<span id="inicio"></span><main class="wrap mod-main" id="catalogo">
   
-  <div class="barra"><input id="q" type="search" placeholder="Buscar productos" aria-label="Buscar productos" autocomplete="off"></div>
-  
-  <div class="grid"><article class="card" data-c="" data-n="cartera cuero amori ugo santini ">
+  <section class="banda-ofertas" id="banda-ofertas" hidden><div><b>🏷 Ofertas</b> <span id="banda-ofertas-txt"></span></div><button class="btn" type="button" data-accion="ver-ofertas">Ver ofertas</button></section>
+  <h2 class="mod-titulo">Catálogo</h2>
+  <div class="mod-filtros">
+    <input id="q" type="search" placeholder="Buscar productos" aria-label="Buscar productos" autocomplete="off">
+    <select id="cat-sel" aria-label="Categoría"><option value="">Todas las categorías</option><option value="__ofertas" hidden>🏷 Ofertas</option></select>
+    <button class="cat cat-ofertas" type="button" data-c="" data-ofertas="1" aria-pressed="false" hidden>🏷 Ofertas</button>
+  </div>
+  <div class="grid mod-grid"><article class="card mcard" data-id="1382" data-c="" data-n="cartera cuero amori ugo santini ">
   <a class="foto" href="p/1382/" aria-label="CARTERA CUERO AMORI UGO SANTINI"><img loading="lazy" src="img/1382-864dd65a63.jpg" alt="CARTERA CUERO AMORI UGO SANTINI"></a>
   <div class="info">
+    
     <a class="nombre" href="p/1382/">CARTERA CUERO AMORI UGO SANTINI</a>
-    <div class="precio">$ 242.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1382">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1382" aria-label="Compartir CARTERA CUERO AMORI UGO SANTINI"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1382">$ 242.000</div><div class="of-detalle" data-of-detalle="1382" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1382" aria-label="Agregar CARTERA CUERO AMORI UGO SANTINI">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera cuero aurora ugo santini ">
+<article class="card mcard" data-id="1387" data-c="" data-n="cartera cuero aurora ugo santini ">
   <a class="foto" href="p/1387/" aria-label="CARTERA CUERO AURORA UGO SANTINI"><img loading="lazy" src="img/1387-9778c77c86.jpg" alt="CARTERA CUERO AURORA UGO SANTINI"></a>
   <div class="info">
+    
     <a class="nombre" href="p/1387/">CARTERA CUERO AURORA UGO SANTINI</a>
-    <div class="precio">$ 230.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1387">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1387" aria-label="Compartir CARTERA CUERO AURORA UGO SANTINI"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1387">$ 230.000</div><div class="of-detalle" data-of-detalle="1387" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1387" aria-label="Agregar CARTERA CUERO AURORA UGO SANTINI">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera cuero chiara ugo santini ">
+<article class="card mcard" data-id="1383" data-c="" data-n="cartera cuero chiara ugo santini ">
   <a class="foto" href="p/1383/" aria-label="CARTERA CUERO CHIARA UGO SANTINI"><img loading="lazy" src="img/1383-0863a68f01.jpg" alt="CARTERA CUERO CHIARA UGO SANTINI"></a>
   <div class="info">
+    
     <a class="nombre" href="p/1383/">CARTERA CUERO CHIARA UGO SANTINI</a>
-    <div class="precio">$ 260.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1383">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1383" aria-label="Compartir CARTERA CUERO CHIARA UGO SANTINI"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1383">$ 260.000</div><div class="of-detalle" data-of-detalle="1383" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1383" aria-label="Agregar CARTERA CUERO CHIARA UGO SANTINI">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera cuero domenica ugo santini ">
+<article class="card mcard" data-id="1388" data-c="" data-n="cartera cuero domenica ugo santini ">
   <a class="foto" href="p/1388/" aria-label="CARTERA CUERO DOMENICA UGO SANTINI"><img loading="lazy" src="img/1388-69756b4de0.jpg" alt="CARTERA CUERO DOMENICA UGO SANTINI"></a>
   <div class="info">
+    
     <a class="nombre" href="p/1388/">CARTERA CUERO DOMENICA UGO SANTINI</a>
-    <div class="precio">$ 230.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1388">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1388" aria-label="Compartir CARTERA CUERO DOMENICA UGO SANTINI"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1388">$ 230.000</div><div class="of-detalle" data-of-detalle="1388" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1388" aria-label="Agregar CARTERA CUERO DOMENICA UGO SANTINI">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera cuero eleo ugo santini ">
+<article class="card mcard" data-id="1381" data-c="" data-n="cartera cuero eleo ugo santini ">
   <a class="foto" href="p/1381/" aria-label="CARTERA CUERO ELEO UGO SANTINI"><img loading="lazy" src="img/1381-9d383b115e.jpg" alt="CARTERA CUERO ELEO UGO SANTINI"></a>
   <div class="info">
+    
     <a class="nombre" href="p/1381/">CARTERA CUERO ELEO UGO SANTINI</a>
-    <div class="precio">$ 230.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1381">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1381" aria-label="Compartir CARTERA CUERO ELEO UGO SANTINI"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1381">$ 230.000</div><div class="of-detalle" data-of-detalle="1381" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1381" aria-label="Agregar CARTERA CUERO ELEO UGO SANTINI">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera cuero leti ugo santini ">
+<article class="card mcard" data-id="1384" data-c="" data-n="cartera cuero leti ugo santini ">
   <a class="foto" href="p/1384/" aria-label="CARTERA CUERO LETI UGO SANTINI"><img loading="lazy" src="img/1384-5a453b4fe2.jpg" alt="CARTERA CUERO LETI UGO SANTINI"></a>
   <div class="info">
+    
     <a class="nombre" href="p/1384/">CARTERA CUERO LETI UGO SANTINI</a>
-    <div class="precio">$ 230.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1384">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1384" aria-label="Compartir CARTERA CUERO LETI UGO SANTINI"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1384">$ 230.000</div><div class="of-detalle" data-of-detalle="1384" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1384" aria-label="Agregar CARTERA CUERO LETI UGO SANTINI">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera cuero roma  ugo santini ">
+<article class="card mcard" data-id="1385" data-c="" data-n="cartera cuero roma  ugo santini ">
   <a class="foto" href="p/1385/" aria-label="CARTERA CUERO ROMA  UGO SANTINI"><img loading="lazy" src="img/1385-03a221f9c1.jpg" alt="CARTERA CUERO ROMA  UGO SANTINI"></a>
   <div class="info">
+    
     <a class="nombre" href="p/1385/">CARTERA CUERO ROMA  UGO SANTINI</a>
-    <div class="precio">$ 290.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1385">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1385" aria-label="Compartir CARTERA CUERO ROMA  UGO SANTINI"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1385">$ 290.000</div><div class="of-detalle" data-of-detalle="1385" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1385" aria-label="Agregar CARTERA CUERO ROMA  UGO SANTINI">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera de rafia tejida  ">
+<article class="card mcard" data-id="301" data-c="" data-n="cartera de rafia tejida  ">
   <a class="foto" href="p/301/" aria-label="CARTERA DE RAFIA TEJIDA "><img loading="lazy" src="img/301-7ac8d5a445.jpg" alt="CARTERA DE RAFIA TEJIDA "></a>
   <div class="info">
+    
     <a class="nombre" href="p/301/">CARTERA DE RAFIA TEJIDA </a>
-    <div class="precio">$ 17.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="301">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="301" aria-label="Compartir CARTERA DE RAFIA TEJIDA "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="301">$ 17.000</div><div class="of-detalle" data-of-detalle="301" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="301" aria-label="Agregar CARTERA DE RAFIA TEJIDA ">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera donatella ugo santini  ">
+<article class="card mcard" data-id="1389" data-c="" data-n="cartera donatella ugo santini  ">
   <a class="foto" href="p/1389/" aria-label="CARTERA DONATELLA UGO SANTINI "><img loading="lazy" src="img/1389-1f62087951.jpg" alt="CARTERA DONATELLA UGO SANTINI "></a>
   <div class="info">
+    
     <a class="nombre" href="p/1389/">CARTERA DONATELLA UGO SANTINI </a>
-    <div class="precio">$ 235.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1389">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1389" aria-label="Compartir CARTERA DONATELLA UGO SANTINI "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1389">$ 235.000</div><div class="of-detalle" data-of-detalle="1389" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1389" aria-label="Agregar CARTERA DONATELLA UGO SANTINI ">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera mini bag oreiro love ">
+<article class="card mcard" data-id="1149" data-c="" data-n="cartera mini bag oreiro love ">
   <a class="foto" href="p/1149/" aria-label="CARTERA MINI BAG OREIRO LOVE"><img loading="lazy" src="img/1149-10898aee9a.jpg" alt="CARTERA MINI BAG OREIRO LOVE"></a>
   <div class="info">
+    
     <a class="nombre" href="p/1149/">CARTERA MINI BAG OREIRO LOVE</a>
-    <div class="precio">$ 59.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1149">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1149" aria-label="Compartir CARTERA MINI BAG OREIRO LOVE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1149">$ 59.000</div><div class="of-detalle" data-of-detalle="1149" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1149" aria-label="Agregar CARTERA MINI BAG OREIRO LOVE">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera mochila oreiro love ">
+<article class="card mcard" data-id="1145" data-c="" data-n="cartera mochila oreiro love ">
   <a class="foto" href="p/1145/" aria-label="CARTERA MOCHILA OREIRO LOVE"><img loading="lazy" src="img/1145-7181cf2775.jpg" alt="CARTERA MOCHILA OREIRO LOVE"></a>
   <div class="info">
+    
     <a class="nombre" href="p/1145/">CARTERA MOCHILA OREIRO LOVE</a>
-    <div class="precio">$ 79.900</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1145">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1145" aria-label="Compartir CARTERA MOCHILA OREIRO LOVE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1145">$ 79.900</div><div class="of-detalle" data-of-detalle="1145" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1145" aria-label="Agregar CARTERA MOCHILA OREIRO LOVE">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera oreiro beige ">
+<article class="card mcard" data-id="211" data-c="" data-n="cartera oreiro beige ">
   <a class="foto" href="p/211/" aria-label="CARTERA OREIRO BEIGE"><img loading="lazy" src="img/211-b15b4afcd8.jpg" alt="CARTERA OREIRO BEIGE"></a>
   <div class="info">
+    
     <a class="nombre" href="p/211/">CARTERA OREIRO BEIGE</a>
-    <div class="precio">$ 69.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="211">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="211" aria-label="Compartir CARTERA OREIRO BEIGE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="211">$ 69.000</div><div class="of-detalle" data-of-detalle="211" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="211" aria-label="Agregar CARTERA OREIRO BEIGE">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera oreiro love ">
+<article class="card mcard" data-id="1468" data-c="" data-n="cartera oreiro love ">
   <a class="foto" href="p/1468/" aria-label="CARTERA OREIRO LOVE"><img loading="lazy" src="img/1468-bcd6f1a58c.jpg" alt="CARTERA OREIRO LOVE"></a>
   <div class="info">
+    
     <a class="nombre" href="p/1468/">CARTERA OREIRO LOVE</a>
-    <div class="precio">$ 77.500</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1468">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1468" aria-label="Compartir CARTERA OREIRO LOVE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1468">$ 77.500</div><div class="of-detalle" data-of-detalle="1468" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1468" aria-label="Agregar CARTERA OREIRO LOVE">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera oreiro love ">
+<article class="card mcard" data-id="204" data-c="" data-n="cartera oreiro love ">
   <a class="foto" href="p/204/" aria-label="CARTERA OREIRO LOVE"><img loading="lazy" src="img/204-8f87e0c757.jpg" alt="CARTERA OREIRO LOVE"></a>
   <div class="info">
+    
     <a class="nombre" href="p/204/">CARTERA OREIRO LOVE</a>
-    <div class="precio">$ 69.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="204">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="204" aria-label="Compartir CARTERA OREIRO LOVE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="204">$ 69.000</div><div class="of-detalle" data-of-detalle="204" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="204" aria-label="Agregar CARTERA OREIRO LOVE">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera oreiro love  ">
+<article class="card mcard" data-id="1517" data-c="" data-n="cartera oreiro love  ">
   <a class="foto" href="p/1517/" aria-label="CARTERA OREIRO LOVE "><img loading="lazy" src="img/1517-a0704aa9cb.jpg" alt="CARTERA OREIRO LOVE "></a>
   <div class="info">
+    
     <a class="nombre" href="p/1517/">CARTERA OREIRO LOVE </a>
-    <div class="precio">$ 77.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1517">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1517" aria-label="Compartir CARTERA OREIRO LOVE "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1517">$ 77.000</div><div class="of-detalle" data-of-detalle="1517" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1517" aria-label="Agregar CARTERA OREIRO LOVE ">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera oreiro love  ">
+<article class="card mcard" data-id="1466" data-c="" data-n="cartera oreiro love  ">
   <a class="foto" href="p/1466/" aria-label="CARTERA OREIRO LOVE "><img loading="lazy" src="img/1466-2c1e22bbff.jpg" alt="CARTERA OREIRO LOVE "></a>
   <div class="info">
+    
     <a class="nombre" href="p/1466/">CARTERA OREIRO LOVE </a>
-    <div class="precio">$ 58.000</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="1466">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="1466" aria-label="Compartir CARTERA OREIRO LOVE "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="1466">$ 58.000</div><div class="of-detalle" data-of-detalle="1466" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="1466" aria-label="Agregar CARTERA OREIRO LOVE ">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera trendy ">
+<article class="card mcard" data-id="860" data-c="" data-n="cartera trendy ">
   <a class="foto" href="p/860/" aria-label="CARTERA TRENDY"><img loading="lazy" src="img/860-a34758bffb.jpg" alt="CARTERA TRENDY"></a>
   <div class="info">
+    
     <a class="nombre" href="p/860/">CARTERA TRENDY</a>
-    <div class="precio">$ 57.600</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="860">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="860" aria-label="Compartir CARTERA TRENDY"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="860">$ 57.600</div><div class="of-detalle" data-of-detalle="860" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="860" aria-label="Agregar CARTERA TRENDY">+</button></div>
   </div>
 </article>
-<article class="card" data-c="" data-n="cartera trendy  ">
+<article class="card mcard" data-id="861" data-c="" data-n="cartera trendy  ">
   <a class="foto" href="p/861/" aria-label="CARTERA TRENDY "><img loading="lazy" src="img/861-b9bb895e85.jpg" alt="CARTERA TRENDY "></a>
   <div class="info">
+    
     <a class="nombre" href="p/861/">CARTERA TRENDY </a>
-    <div class="precio">$ 55.700</div>
-    <span class="stock ok">En stock</span>
-  </div>
-  <div class="acc">
-    <button class="btn btn-ac" data-accion="agregar" data-id="861">Agregar</button>
-    <button class="btn icono" data-accion="compartir" data-id="861" aria-label="Compartir CARTERA TRENDY "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <div class="mfila"><div><div class="precio" data-precio="861">$ 55.700</div><div class="of-detalle" data-of-detalle="861" hidden></div><span class="stock ok">En stock</span></div>
+    <button class="mas" data-accion="agregar" data-id="861" aria-label="Agregar CARTERA TRENDY ">+</button></div>
   </div>
 </article></div>
   <p class="vacio" id="sin-resultados" hidden>No encontramos productos con esa búsqueda.</p>
-  <div class="pie" style="padding-bottom:0"><button class="btn" data-accion="compartir-tienda">Compartir esta tienda</button></div>
 </main>
 
-<footer class="pie">
-  <div>DORREGO 21, San Vicente, Misiones</div>
-  
-  <a class="btn" href="https://wa.me/3755833487" target="_blank" rel="noopener">Consultar por WhatsApp</a>
-  <div id="actualizado" style="opacity:.75;font-size:12px"></div>
+<footer class="mod-pie" id="ubicacion">
+  <div class="mod-pie-in">
+    <div><strong>Roberto Javier Mendoza</strong></div>
+    <div><p>📍 <a href="https://www.google.com/maps/search/?api=1&amp;query=DORREGO%2021%2C%20San%20Vicente%2C%20Misiones" target="_blank" rel="noopener">DORREGO 21, San Vicente, Misiones</a></p></div>
+    <div><a class="mod-btn" href="https://wa.me/3755833487" target="_blank" rel="noopener">Consultar por WhatsApp</a><p id="actualizado" style="opacity:.75;font-size:12px"></p></div>
+  </div>
 </footer>
 <div class="velo" id="velo" data-accion="cerrar"></div>
 <aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-titulo">
@@ -262,7 +220,8 @@
   <div class="cuerpo" id="panel-cuerpo"></div>
   <footer id="panel-pie"></footer>
 </aside>
-<script type="application/json" id="datos">{"base":"https://unicomsoluciones-sv.github.io/Luvipa-Store","modo":"estatico","urlProducto":"https://unicomsoluciones-sv.github.io/Luvipa-Store/p/{id}/","urlTienda":"https://unicomsoluciones-sv.github.io/Luvipa-Store/","estado":"estado.json","nombre":"Roberto Javier Mendoza","whatsapp":"3755833487","productos":{"204":{"n":"CARTERA OREIRO LOVE","p":69000,"s":null,"sin":false,"st":"En stock","f":"img/204-8f87e0c757.jpg"},"211":{"n":"CARTERA OREIRO BEIGE","p":69000,"s":null,"sin":false,"st":"En stock","f":"img/211-b15b4afcd8.jpg"},"301":{"n":"CARTERA DE RAFIA TEJIDA ","p":17000,"s":null,"sin":false,"st":"En stock","f":"img/301-7ac8d5a445.jpg"},"860":{"n":"CARTERA TRENDY","p":57600,"s":null,"sin":false,"st":"En stock","f":"img/860-a34758bffb.jpg"},"861":{"n":"CARTERA TRENDY ","p":55700,"s":null,"sin":false,"st":"En stock","f":"img/861-b9bb895e85.jpg"},"1145":{"n":"CARTERA MOCHILA OREIRO LOVE","p":79900,"s":null,"sin":false,"st":"En stock","f":"img/1145-7181cf2775.jpg"},"1149":{"n":"CARTERA MINI BAG OREIRO LOVE","p":59000,"s":null,"sin":false,"st":"En stock","f":"img/1149-10898aee9a.jpg"},"1381":{"n":"CARTERA CUERO ELEO UGO SANTINI","p":230000,"s":null,"sin":false,"st":"En stock","f":"img/1381-9d383b115e.jpg"},"1382":{"n":"CARTERA CUERO AMORI UGO SANTINI","p":242000,"s":null,"sin":false,"st":"En stock","f":"img/1382-864dd65a63.jpg"},"1383":{"n":"CARTERA CUERO CHIARA UGO SANTINI","p":260000,"s":null,"sin":false,"st":"En stock","f":"img/1383-0863a68f01.jpg"},"1384":{"n":"CARTERA CUERO LETI UGO SANTINI","p":230000,"s":null,"sin":false,"st":"En stock","f":"img/1384-5a453b4fe2.jpg"},"1385":{"n":"CARTERA CUERO ROMA  UGO SANTINI","p":290000,"s":null,"sin":false,"st":"En stock","f":"img/1385-03a221f9c1.jpg"},"1387":{"n":"CARTERA CUERO AURORA UGO SANTINI","p":230000,"s":null,"sin":false,"st":"En stock","f":"img/1387-9778c77c86.jpg"},"1388":{"n":"CARTERA CUERO DOMENICA UGO SANTINI","p":230000,"s":null,"sin":false,"st":"En stock","f":"img/1388-69756b4de0.jpg"},"1389":{"n":"CARTERA DONATELLA UGO SANTINI ","p":235000,"s":null,"sin":false,"st":"En stock","f":"img/1389-1f62087951.jpg"},"1466":{"n":"CARTERA OREIRO LOVE ","p":58000,"s":null,"sin":false,"st":"En stock","f":"img/1466-2c1e22bbff.jpg"},"1468":{"n":"CARTERA OREIRO LOVE","p":77500,"s":null,"sin":false,"st":"En stock","f":"img/1468-bcd6f1a58c.jpg"},"1517":{"n":"CARTERA OREIRO LOVE ","p":77000,"s":null,"sin":false,"st":"En stock","f":"img/1517-a0704aa9cb.jpg"}}}</script>
+<script type="application/json" id="datos">{"ofertas":[],"horarioOfertas":{"activo":false,"desde":"","hasta":""},"base":"https://unicomsoluciones-sv.github.io/Luvipa-Store","modo":"estatico","urlProducto":"https://unicomsoluciones-sv.github.io/Luvipa-Store/p/{id}/","urlTienda":"https://unicomsoluciones-sv.github.io/Luvipa-Store/","estado":"estado.json","nombre":"Roberto Javier Mendoza","whatsapp":"3755833487","productos":{"204":{"n":"CARTERA OREIRO LOVE","p":69000,"s":null,"sin":false,"st":"En stock","f":"img/204-8f87e0c757.jpg","c":"","sr":""},"211":{"n":"CARTERA OREIRO BEIGE","p":69000,"s":null,"sin":false,"st":"En stock","f":"img/211-b15b4afcd8.jpg","c":"","sr":""},"301":{"n":"CARTERA DE RAFIA TEJIDA ","p":17000,"s":null,"sin":false,"st":"En stock","f":"img/301-7ac8d5a445.jpg","c":"","sr":""},"860":{"n":"CARTERA TRENDY","p":57600,"s":null,"sin":false,"st":"En stock","f":"img/860-a34758bffb.jpg","c":"","sr":""},"861":{"n":"CARTERA TRENDY ","p":55700,"s":null,"sin":false,"st":"En stock","f":"img/861-b9bb895e85.jpg","c":"","sr":""},"1145":{"n":"CARTERA MOCHILA OREIRO LOVE","p":79900,"s":null,"sin":false,"st":"En stock","f":"img/1145-7181cf2775.jpg","c":"","sr":""},"1149":{"n":"CARTERA MINI BAG OREIRO LOVE","p":59000,"s":null,"sin":false,"st":"En stock","f":"img/1149-10898aee9a.jpg","c":"","sr":""},"1381":{"n":"CARTERA CUERO ELEO UGO SANTINI","p":230000,"s":null,"sin":false,"st":"En stock","f":"img/1381-9d383b115e.jpg","c":"","sr":""},"1382":{"n":"CARTERA CUERO AMORI UGO SANTINI","p":242000,"s":null,"sin":false,"st":"En stock","f":"img/1382-864dd65a63.jpg","c":"","sr":""},"1383":{"n":"CARTERA CUERO CHIARA UGO SANTINI","p":260000,"s":null,"sin":false,"st":"En stock","f":"img/1383-0863a68f01.jpg","c":"","sr":""},"1384":{"n":"CARTERA CUERO LETI UGO SANTINI","p":230000,"s":null,"sin":false,"st":"En stock","f":"img/1384-5a453b4fe2.jpg","c":"","sr":""},"1385":{"n":"CARTERA CUERO ROMA  UGO SANTINI","p":290000,"s":null,"sin":false,"st":"En stock","f":"img/1385-03a221f9c1.jpg","c":"","sr":""},"1387":{"n":"CARTERA CUERO AURORA UGO SANTINI","p":230000,"s":null,"sin":false,"st":"En stock","f":"img/1387-9778c77c86.jpg","c":"","sr":""},"1388":{"n":"CARTERA CUERO DOMENICA UGO SANTINI","p":230000,"s":null,"sin":false,"st":"En stock","f":"img/1388-69756b4de0.jpg","c":"","sr":""},"1389":{"n":"CARTERA DONATELLA UGO SANTINI ","p":235000,"s":null,"sin":false,"st":"En stock","f":"img/1389-1f62087951.jpg","c":"","sr":""},"1466":{"n":"CARTERA OREIRO LOVE ","p":58000,"s":null,"sin":false,"st":"En stock","f":"img/1466-2c1e22bbff.jpg","c":"","sr":""},"1468":{"n":"CARTERA OREIRO LOVE","p":77500,"s":null,"sin":false,"st":"En stock","f":"img/1468-bcd6f1a58c.jpg","c":"","sr":""},"1517":{"n":"CARTERA OREIRO LOVE ","p":77000,"s":null,"sin":false,"st":"En stock","f":"img/1517-a0704aa9cb.jpg","c":"","sr":""}}}</script>
+<script src="assets/ofertas.js" defer></script>
 <script src="assets/tienda.js" defer></script>
 </body>
 </html>
