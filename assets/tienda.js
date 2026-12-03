@@ -330,13 +330,34 @@
     if (activo && activo.getAttribute('data-g') === '3d') mostrar(activo);
   });
 
-  // Tocar una foto de la ficha la agranda a pantalla completa.
-  document.addEventListener('click', function (ev) {
-    var im = ev.target.closest && ev.target.closest('img[data-zoom]'); if (!im) return;
+  // Tocar una foto de la ficha (o la lupa de una tarjeta) la agranda a pantalla completa.
+  function abrirZoom(src, alt) {
     var cap = el('div', 'zoom'); cap.setAttribute('role', 'dialog'); cap.setAttribute('aria-label', 'Foto ampliada');
-    var g = el('img'); g.src = im.src; g.alt = im.alt; cap.appendChild(g);
+    var g = el('img'); g.src = src; g.alt = alt || ''; cap.appendChild(g);
     cap.addEventListener('click', function () { if (cap.parentNode) cap.parentNode.removeChild(cap); });
     document.body.appendChild(cap);
+  }
+  document.addEventListener('click', function (ev) {
+    var lp = ev.target.closest && ev.target.closest('.lupa');
+    if (lp) { ev.preventDefault(); ev.stopPropagation(); var ci = lp.parentNode.querySelector('img'); if (ci) abrirZoom(ci.currentSrc || ci.src, ci.alt); return; }
+    var im = ev.target.closest && ev.target.closest('img[data-zoom]'); if (!im) return;
+    abrirZoom(im.src, im.alt);
+  });
+  // Lupa sobre la foto de cada tarjeta (aparece al pasar el mouse) y zoom que sigue al mouse en la ficha.
+  $$('.card .foto').forEach(function (f) {
+    if (!f.querySelector('img')) return;
+    var l = el('span', 'lupa'); l.setAttribute('role', 'button'); l.setAttribute('aria-label', 'Ampliar la foto'); l.title = 'Ampliar la foto';
+    l.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>';
+    f.appendChild(l);
+  });
+  $$('[data-escenario]').forEach(function (esc) {
+    esc.addEventListener('mousemove', function (ev) {
+      var im = esc.querySelector('img'); if (!im || !window.matchMedia || !matchMedia('(hover:hover)').matches) return;
+      var r = esc.getBoundingClientRect();
+      im.style.transformOrigin = ((ev.clientX - r.left) / r.width * 100) + '% ' + ((ev.clientY - r.top) / r.height * 100) + '%';
+      im.classList.add('zoomando');
+    });
+    esc.addEventListener('mouseleave', function () { var im = esc.querySelector('img'); if (im) im.classList.remove('zoomando'); });
   });
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') { var z = $('.zoom'); if (z && z.parentNode) z.parentNode.removeChild(z); } });
 
